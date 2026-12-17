@@ -1,2 +1,2 @@
-# boomer-palace.github.io
+# boomer-palace
 Home decor and color palette
