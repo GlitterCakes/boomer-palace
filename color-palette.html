@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whole House Color Palette | Sherwin-Williams</title>
+<style>
+:root {
+  --ink: #393832;
+  --muted: #77746c;
+  --paper: #faf8f4;
+  --line: #e6e0d6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, serif;
+  line-height: 1.6;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 48px 28px;
+}
+h1 { font-size: 38px; font-weight: 400; margin-bottom: 8px; }
+h2 { font-size: 25px; font-weight: 400; margin-top: 44px; }
+h3 { font-size: 19px; margin-bottom: 5px; }
+p, li { font-family: Arial, sans-serif; }
+.subtitle { color: var(--muted); }
+.intro {
+  border-left: 4px solid #adbc b4;
+  border-left-color: #ADBCB4;
+  padding: 12px 18px;
+  background: #f1eee8;
+  margin: 28px 0;
+}
+.palette {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+.color {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.swatch { height: 130px; }
+.details { padding: 14px; }
+.details h3 { margin-top: 0; }
+.code {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 13px;
+}
+.hex {
+  font-family: monospace;
+  color: var(--muted);
+  font-size: 13px;
+}
+.role { font-size: 13px; color: var(--muted); }
+a { color: #686b5b; }
+.rooms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.room {
+  padding: 18px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  break-inside: avoid;
+}
+.room h3 { margin-top: 0; }
+.paint {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+}
+.note {
+  background: #f0ede6;
+  padding: 20px;
+  border-radius: 9px;
+  font-family: Arial, sans-serif;
+}
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: 45px;
+  padding-top: 20px;
+  color: var(--muted);
+  font: 12px Arial, sans-serif;
+}
+button {
+  padding: 11px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: #55594c;
+  color: white;
+  cursor: pointer;
+}
+.room-white-sesame {
+    background-color: #E3DBCD;
+}
+.room-fresh-eucalyptus {
+    background-color: #ADBCB4;
+}
+.room-natural-linen {
+    background-color: #DFD3C3;
+}
+.room-settlement {
+    color: #FFF;
+    background-color: #7E7970;
+}
+.room-redend-point {
+    background-color: #AE8E7E;
+}
+.room-laurel-woods {
+    background-color: #44493D;
+}
+.room-settlement-laurel-woods {
+    color: #FFF;
+    background: linear-gradient(
+        135deg,
+        #7E7970 50%,
+        #44493D 50%
+  );
+}
+@media(max-width:650px) {
+  main { padding: 28px 17px; }
+  h1 { font-size: 29px; }
+  .palette { grid-template-columns: repeat(2,1fr); }
+  .rooms { grid-template-columns: 1fr; }
+}
+@media print {
+  body { background: white; }
+  main { padding: 10px; }
+  button { display: none; }
+  .color, .room { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <p class="subtitle">SHERWIN-WILLIAMS · INTERIOR DESIGN PLAN</p>
+  <h1>Whole-Home Color Palette</h1>
+  <p class="subtitle">Warm Organic · Earthy Clay · Natural Neutrals</p>
+</header>
+
+<div class="intro">
+  <strong>Design direction</strong>
+  <p>A warm, cohesive home designed around the existing honey-oak cabinetry, warm beige/golden tile, and brown granite countertops. The palette combines creamy neutrals, muted earthy accents, and a dedicated eucalyptus-green primary bathroom.</p>
+</div>
+
+<h2>The Six-Color Palette</h2>
+<p>Digital swatches use the published color-reference HEX values. Actual appearance varies with lighting, display calibration, paint finish, and application.</p>
+
+<section class="palette">
+
+<div class="color">
+  <div class="swatch" style="background:#E3DBCD"></div>
+  <div class="details">
+    <h3>White Sesame</h3>
+    <div class="code">SW 9586</div>
+    <div class="hex">#E3DBCD · RGB 227, 219, 205</div>
+    <p class="role">PRIMARY WHOLE-HOME NEUTRAL</p>
+    <p>Warm, light greige-white. The main connecting color for the living areas, kitchen, hallways, and selected bedrooms.</p>
+    <a href="https://www.sherwin-williams.com/en-us/color/color-family/neutral-paint-colors/sw9586-white-sesame">Sherwin-Williams color page</a>
+  </div>
+</div>
+
+<div class="color">
+  <div class="swatch" style="background:#ADBCB4"></div>
+  <div class="details">
+    <h3>Fresh Eucalyptus</h3>
+    <div class="code">SW 9658</div>
+    <div class="hex">#ADBCB4 · RGB 173, 188, 180</div>
+    <p class="role">PRIMARY BATHROOM ONLY</p>
+    <p>Muted, cool gentle green. Reserved for the master bathroom to create a calming spa-like retreat with the oak vanity.</p>
+    <a href="https://www.sherwin-williams.com/en-us/color/color-family/neutral-paint-colors/SW9658-fresh-eucalyptus">Sherwin-Williams color page</a>
+  </div>
+</div>
+
+<div class="color">
+  <div class="swatch" style="background:#DFD3C3"></div>
+  <div class="details">
+    <h3>Natural Linen</h3>
+    <div class="code">SW 9109</div>
+    <div class="hex">#DFD3C3 · RGB 223, 211, 195</div>
+    <p class="role">WARM SECONDARY NEUTRAL</p>
+    <p>Warm beige with greige influence. Adds softness and warmth to bedrooms and the family room.</p>
+    <a href="https://www.sherwin-williams.com/en-us/color/color-family/yellow-paint-colors/SW9109-natural-linen">Sherwin-Williams color page</a>
+  </div>
+</div>
+
+<div class="color">
+  <div class="swatch" style="background:#7E7970"></div>
+  <div class="details">
+    <h3>Settlement</h3>
+    <div class="code">SW 9594</div>
+    <div class="hex">#7E7970 · RGB 126, 121, 112</div>
+    <p class="role">SOFT CONTRAST</p>
+    <p>A deeper muted taupe-gray. Provides a grounded alternative for the office or other accent spaces.</p>
+    <a href="https://www.sherwin-williams.com/en-us/color/color-family/neutral-paint-colors/SW9594-settlement">Sherwin-Williams color page</a>
+  </div>
+</div>
+
+<div class="color">
+  <div class="swatch" style="background:#AE8E7E"></div>
+  <div class="details">
+    <h3>Redend Point</h3>
+    <div class="code">SW 9081</div>
+    <div class="hex">#AE8E7E · RGB 174, 142, 126</div>
+    <p class="role">EARTHY CLAY ACCENT</p>
+    <p>Dusty clay with rosy-brown undertones. Adds warmth and personality, especially in the powder room.</p>
+    <a href="https://www.sherwin-williams.com/en-us/color/color-family/red-paint-colors/SW9081-redend-point">Sherwin-Williams color page</a>
+  </div>
+</div>
+
+<div class="color">
+  <div class="swatch" style="background:#44493D"></div>
+  <div class="details">
+    <h3>Laurel Woods</h3>
+    <div class="code">SW 7749</div>
+    <div class="hex">#44493D · RGB 68, 73, 61</div>
+    <p class="role">DEEP ACCENT COLOR</p>
+    <p>Deep earthy green with charcoal influence. Use sparingly in decor, furniture, or a small accent area.</p>
+    <a href="https://www.sherwin-williams.com/en-us/color/color-family/neutral-paint-colors/sw7749-laurel-woods">Sherwin-Williams color page</a>
+  </div>
+</div>
+
+</section>
+
+<h2>Room-by-Room Painting Plan</h2>
+<p>The assignments below are designed to create continuity while giving individual spaces their own character.</p>
+
+<section class="rooms">
+
+<div class="room room-white-sesame">
+  <h3>1. Living Room</h3>
+  <div class="paint">White Sesame · SW 9586</div>
+  <p>Main living area, including the converted dining space. Keep this area light and continuous.</p>
+</div>
+
+<div class="room room-natural-linen">
+  <h3>2. Family Room</h3>
+  <div class="paint">Natural Linen · SW 9109</div>
+  <p>A slightly warmer, cozier neutral to distinguish this gathering space from the living room.</p>
+</div>
+
+<div class="room room-white-sesame">
+  <h3>3. Kitchen</h3>
+  <div class="paint">White Sesame · SW 9586</div>
+  <p>Coordinates with the existing honey-oak cabinets, brown granite, and beige tile.</p>
+</div>
+
+<div class="room room-natural-linen">
+  <h3>4. Master Bedroom</h3>
+  <div class="paint">Natural Linen · SW 9109</div>
+  <p>A restful, warm neutral that transitions nicely into the green master bathroom.</p>
+</div>
+
+<div class="room room-fresh-eucalyptus">
+  <h3>5. Master Bathroom</h3>
+  <div class="paint">Fresh Eucalyptus · SW 9658</div>
+  <p>The dedicated spa-inspired green room. Designed around the existing oak vanity, granite, and tile.</p>
+</div>
+
+<div class="room room-white-sesame">
+  <h3>6. Second Bathroom</h3>
+  <div class="paint">White Sesame · SW 9586</div>
+  <p>A warm, light neutral that complements the existing shared finishes.</p>
+</div>
+
+<div class="room room-redend-point">
+  <h3>7. Powder Room</h3>
+  <div class="paint">Redend Point · SW 9081</div>
+  <p>The opportunity for a more distinctive color. Dusty clay adds warmth and personality to a small space.</p>
+</div>
+
+<div class="room room-white-sesame">
+  <h3>8. Bedroom One</h3>
+  <div class="paint">White Sesame · SW 9586</div>
+  <p>Light, flexible, and timeless. A neutral backdrop for different furnishings and bedding.</p>
+</div>
+
+<div class="room room-natural-linen">
+  <h3>9. Bedroom Two</h3>
+  <div class="paint">Natural Linen · SW 9109</div>
+  <p>A warmer bedroom option that maintains the whole-home palette.</p>
+</div>
+
+<div class="room room-settlement-laurel-woods">
+  <h3>10. Office</h3>
+  <div class="paint">Settlement · SW 9594</div>
+  <p>A grounded, sophisticated neutral. Laurel Woods is an optional deeper accent for furniture or a feature wall.</p>
+</div>
+
+<div class="room room-white-sesame">
+  <h3>Hallways & Connecting Spaces</h3>
+  <div class="paint">White Sesame · SW 9586</div>
+  <p>Maintain continuity between the main living areas and bedrooms.</p>
+</div>
+
+</section>
+
+<h2>Design Guidelines</h2>
+<div class="note">
+  <ul>
+    <li><strong>Existing finishes:</strong> Preserve and complement the honey-oak cabinetry, beige/golden tile, and brown granite.</li>
+    <li><strong>Main neutral:</strong> White Sesame should do most of the work throughout the home.</li>
+    <li><strong>Warmth:</strong> Natural Linen adds variation without introducing a competing undertone.</li>
+    <li><strong>Clay accent:</strong> Redend Point adds a distinct earthy color, especially in the powder room.</li>
+    <li><strong>Green:</strong> Fresh Eucalyptus stays exclusive to the master bathroom.</li>
+    <li><strong>Depth:</strong> Laurel Woods is an occasional accent rather than a major wall color.</li>
+    <li><strong>Trim:</strong> Choose a consistent warm white trim after testing it against the tile and White Sesame.</li>
+    <li><strong>Metals:</strong> Brushed champagne bronze or aged brass can tie the wood and warm stone together.</li>
+  </ul>
+</div>
+
+<h2>Before Purchasing Paint</h2>
+<div class="note">
+  <p>Order physical samples of White Sesame, Natural Linen, Redend Point, and Fresh Eucalyptus first.</p>
+  <p>Place the samples beside the existing tile, granite, and oak cabinetry. Check them in morning light, afternoon light, and evening artificial lighting.</p>
+  <p>Also test the intended trim color next to White Sesame. The same paint can look quite different depending on light, sheen, and surrounding materials.</p>
+  <p><strong>Important:</strong> HEX and RGB values are digital reference values. A browser swatch cannot reproduce physical paint with guaranteed accuracy. Sherwin-Williams recommends physical samples to confirm selections.</p>
+</div>
+
+<footer>
+  <p>WHOLE-HOME COLOR PLAN · SHERWIN-WILLIAMS</p>
+  <p>Prepared as a working interior paint reference. Color selections are recommendations, not final paint approvals.</p>
+  <p>Official color references: Sherwin-Williams. Digital color values are subject to display variation.</p>
+  <button onclick="window.print()">Print / Save as PDF</button>
+</footer>
+
+</main>
+</body>
+</html>
